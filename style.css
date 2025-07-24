@@ -1,0 +1,315 @@
+* {
+  margin: 0;
+  padding:0;
+  box-sizing: border-box;
+  font-family: Arial, Sans-serif;
+  color: white;
+}
+.back-img{
+  background-image:url(header-image.png);
+}
+body {
+  height: 100%;
+  width: 100%;
+  background-size: cover;
+}
+.overlay {
+  height: 120px;
+  padding: 20px 40px;
+  padding-right: 20px;
+  padding-left: 20px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  background-color: rgba(0, 0, 0, 0.84);
+}
+.navbar {
+  height: 80px;
+  width: 85%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+.logo {
+  width: 130px;
+}
+.navbuttons {
+  display: flex;
+  gap: 15px;
+  margin-left: 10px;
+  padding: 10px 35px;
+  justify-content: flex-end;
+}
+.lang,
+.sign-up {
+  color: white;
+  padding: 7px 15px;
+  font-size: 1.25rem;
+  border-radius: 3px;
+}
+.sign-up {
+  background-color: rgb(229, 9, 20);
+  border: none;
+}
+.lang {
+  background-color: transparent;
+  border:2px  solid rgb(45, 43, 43);
+}
+.lang:focus{border:2px double white;
+}
+.content-box {
+  background-color: rgba(0, 0, 0, 0.84);
+  height: 650px;
+  display:flexbox;
+  padding-left:15rem;
+  justify-content: center;
+}
+.get-button {
+  height: 50px;
+  width: 160px;
+  background-color: rgb(229, 9, 20);
+  font-size: 1.25rem;
+  font-weight: 500px;
+  border: none;
+  align-items: center;
+  border-radius: 3px;
+  margin-left:10px;
+}
+input {
+  width: 340px;
+  height: 50px;
+  padding-top: 20px;
+  padding-bottom: 4px;
+  padding-right: 16px;
+  padding-left: 16px;
+  background-color: transparent;
+  font-size: 1.25rem;
+  font-weight: 550px;
+  color: inherit;
+  border: 2px solid inherit;
+}
+.first-part {
+  padding-top: 17%;
+  padding-left:20%;
+  padding-right:20%;
+  display: flexbox;
+  
+}
+.second-part {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  padding-top:10px;
+  padding-right:15rem;
+}
+.email {
+  display: inline-flex;
+  gap: 15px;
+  padding: 10px;
+}
+.email:focus{
+  border:2px  double white;
+}
+.sign-up:hover {
+  background-color: rgb(168, 17, 17);
+}
+.get-button:hover {
+  background-color: rgb(168, 17, 17);
+}
+input:focus {
+  border: 2px double inherit;
+  font-size:10px;
+  padding-bottom:20px;
+}
+p{
+  margin-top:10px;
+  font-size:18px;
+}
+.trending-section{
+  height:140px;
+  width:100%;
+  position:relative;
+  background:linear-gradient(to bottom, #0a0a23, #000);
+}
+.curved-line{
+  width:100%;
+  height:10px;
+  background:radial-gradient(ellipse  at center ,  #ff0057, #ff0000,transparent);
+  border-bottom: 1.75px solid #b40314;
+  border-radius:100% 100% 0 0;
+}
+h2{
+  padding-left:55px;
+  padding-top:35px;
+}
+.movies{
+  height:350px;
+  width:100%;
+  background-color: #000;
+  padding-left:50px;
+  display:flex;
+  justify-content: space-evenly;
+}
+.img{
+  height:260px;
+  width:170px;
+  background-size:Cover;
+  border:2px solid none;
+  border-radius:5px;
+}
+.img:hover{
+  height:290px;
+  width:185px;
+}
+.head{
+  background-color:#000;
+  padding-left:55px;
+  padding-top:25px;
+  margin-top:0px;
+  font-size:1.5rem;
+  font-weight:14px;
+}
+.reasons{
+  height:400px;
+  width:100%;
+  background-color:#000;
+  display:flex;
+  justify-content: space-evenly;
+  padding-top:45px;
+}
+.box{
+   padding-top:15px;
+   padding-bottom:45px;
+  height:290px;
+  width:250px;
+  border:6px solid none;
+  border-radius:10px;
+ background:linear-gradient(135deg,#2b0a3d,#5e125e);
+ align-items: center;
+}
+.box-head{
+  margin-left:15px;
+  padding-right:15px;
+  margin-top:10px;
+  font-size:1.5rem;
+  font-weight:20px;
+  font-family: Neue, Segoe UI, Roboto, Ubuntu, sans;
+}
+.line{
+  margin-left:17px;
+  padding-right:10px;
+  margin-top:10px;
+  font-size:1rem;
+  font-weight:15px;
+  font-family: Neue, Segoe UI, Roboto, Ubuntu, sans;
+  color:grey;
+  
+}
+.q{
+  height:70px;
+  width:90%;
+  background-color: rgba(36, 35, 35, 1.5);
+  border:2px solid transparent;
+  text-align:left;
+  padding:1.5rem;
+  margin:10px;
+  font-size:1.25rem;
+  font-family: Neue, Segoe UI, Roboto, Ubuntu, sans;
+
+}
+.questions{
+  height:550px;
+  width:100%;
+  background-color: #000;
+  padding-left:55px;
+  padding-top:20px;
+  justify-content:center;
+}
+.faq{
+  background-color: #000;
+}
+.q:hover{
+  background-color: rgb(56, 56, 56);
+}
+.last-part{
+  height:120px;
+  width:100%;
+  background-color: #000;
+  padding-left:55px;
+  padding-top:20px;
+  text-align:center;
+}
+.second-sign-up{
+   display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  padding-left:180px;
+  padding-top:10px;
+  padding-right:180px;
+}
+.bottom-part{
+  padding-top:10px;
+  height:400px;
+  width:100%;
+  background-color: #000;
+
+}
+.foot-panel1{
+  height:26px;
+  width:350px;
+  color:#FFFFFFB3;
+  font:Neue, Segoe UI, Roboto, Ubuntu, sans;
+  padding:3px;
+  padding-top:30px;
+  padding-left:60px;
+  margin-left:55px;
+}
+.panel2{
+ display: flex;
+  justify-content: space-evenly;
+  text-align: left;
+  margin-top:20px;
+ 
+}
+ul a{
+  display:block;
+  color:#FFFFFFB3;
+  margin-top:10px;
+  font:Neue, Segoe UI, Roboto, Ubuntu, sans;
+}
+.protect{
+  color:#FFFFFFB3;
+  font-size:10px;
+  margin-left:55px;
+}
+.protect a{
+  color:blue;
+  margin-top:20px;
+}
+.end{
+  font-size:14px;
+  font:Neue, Segoe UI, Roboto, Ubuntu, sans;
+  margin-left:55px;
+  margin-top:20px;
+}
+.protect p{
+  font-size:12px;
+  font:Neue, Segoe UI, Roboto, Ubuntu, sans;
+}
+.last-button{
+  height:35px;
+  width:100px;
+  background-color:rgba(58, 57, 57, 0.337);
+  border:2px solid grey;
+  border-radius:4px;
+  font:Neue, Segoe UI, Roboto, Ubuntu, sans;
+  margin-left:55px;
+  margin-top:45px;
+}
+.last-button:focus{
+  border:2px double white;
+  height:37px;
+}
